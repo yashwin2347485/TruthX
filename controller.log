@@ -1,0 +1,43 @@
+2026-04-13 09:08:47 | INFO | controller | args: Namespace(host='localhost', port=21001, dispatch_method='shortest_queue', ssl=False)
+2026-04-13 09:08:47 | ERROR | stderr | [32mINFO[0m:     Started server process [[36m31512[0m]
+2026-04-13 09:08:47 | ERROR | stderr | [32mINFO[0m:     Waiting for application startup.
+2026-04-13 09:08:47 | ERROR | stderr | [32mINFO[0m:     Application startup complete.
+2026-04-13 09:08:47 | ERROR | stderr | [32mINFO[0m:     Uvicorn running on [1mhttp://localhost:21001[0m (Press CTRL+C to quit)
+2026-04-13 09:10:08 | INFO | controller | Register a new worker: http://localhost:31000
+2026-04-13 09:10:08 | INFO | controller | Register done: http://localhost:31000, {'model_names': ['Llama-2-7B-hf'], 'speed': 1, 'queue_length': 0}
+2026-04-13 09:10:08 | INFO | stdout | [32mINFO[0m:     ::1:65199 - "[1mPOST /register_worker HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:10:54 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:10:54 | INFO | stdout | [32mINFO[0m:     ::1:51924 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:11:39 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:11:39 | INFO | stdout | [32mINFO[0m:     ::1:62886 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:12:25 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:12:25 | INFO | stdout | [32mINFO[0m:     ::1:65162 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:12:34 | INFO | controller | Register an existing worker: http://localhost:31000
+2026-04-13 09:12:34 | INFO | controller | Register done: http://localhost:31000, {'model_names': ['Llama-2-7b-chat-TruthX'], 'speed': 1, 'queue_length': 0}
+2026-04-13 09:12:34 | INFO | stdout | [32mINFO[0m:     ::1:65166 - "[1mPOST /register_worker HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:13:10 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:13:10 | INFO | stdout | [32mINFO[0m:     ::1:57107 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:13:55 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:13:55 | INFO | stdout | [32mINFO[0m:     ::1:58468 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:14:40 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:14:40 | INFO | stdout | [32mINFO[0m:     ::1:62200 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:15:25 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:15:25 | INFO | stdout | [32mINFO[0m:     ::1:53246 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:16:10 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:16:10 | INFO | stdout | [32mINFO[0m:     ::1:56394 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:16:55 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:16:55 | INFO | stdout | [32mINFO[0m:     ::1:63545 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:17:40 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:17:40 | INFO | stdout | [32mINFO[0m:     ::1:54031 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:18:25 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:18:25 | INFO | stdout | [32mINFO[0m:     ::1:54037 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:19:10 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:19:10 | INFO | stdout | [32mINFO[0m:     ::1:61423 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:19:55 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:19:55 | INFO | stdout | [32mINFO[0m:     ::1:49669 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:20:40 | INFO | controller | Receive heart beat. http://localhost:31000
+2026-04-13 09:20:40 | INFO | stdout | [32mINFO[0m:     ::1:53530 - "[1mPOST /receive_heart_beat HTTP/1.1[0m" [32m200 OK[0m
+2026-04-13 09:21:00 | ERROR | stderr | [32mINFO[0m:     Shutting down
+2026-04-13 09:21:00 | ERROR | stderr | [32mINFO[0m:     Waiting for application shutdown.
+2026-04-13 09:21:00 | ERROR | stderr | [32mINFO[0m:     Application shutdown complete.
+2026-04-13 09:21:00 | ERROR | stderr | [32mINFO[0m:     Finished server process [[36m31512[0m]
